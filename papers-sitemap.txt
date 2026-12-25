@@ -1,3 +1,4 @@
+https://liangzhangprc.github.io/attaches/papers/2026-ral-tqbot-morphology-reconfigurable-quadruped.pdf
 https://liangzhangprc.github.io/attaches/papers/2026-iccsie-sparse-llm-planning-leader-follower-uav-swarm-formation.pdf
 https://liangzhangprc.github.io/attaches/papers/2026-iccsie-multi-label-concurrent-cyberattacks.pdf
 https://liangzhangprc.github.io/attaches/papers/2026-iccsse-occlusion-aware-riemannian-gdop-lunar-positioning.pdf
